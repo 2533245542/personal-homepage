@@ -7,6 +7,7 @@ pub: "JAMIA Open"
 pub_date: "2024; 7(3):ooae075"
 pub_last: ' <span class="badge badge-pill badge-publication badge-success">Journal Article</span>'
 abstract: "A question-answering framework for generalizable clinical note section identification using large language models."
+abstract_zh: "利用大语言模型构建问答框架，提升临床记录章节识别的泛化能力。"
 authors:
   - Weipeng Zhou
   - Timothy A. Miller

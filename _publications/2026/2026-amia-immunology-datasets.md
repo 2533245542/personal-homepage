@@ -7,6 +7,7 @@ pub: "AMIA 2026 Annual Symposium"
 pub_date: "2026"
 pub_last: ' <span class="badge badge-pill badge-publication badge-info">Accepted Poster</span>'
 abstract: "A literature-mining study for automatically recognizing diverse immunology datasets in full-text articles."
+abstract_zh: "利用文献挖掘方法，自动识别全文文章中的各类免疫学数据集。"
 authors:
   - Weipeng Zhou
   - Yuqing Guo

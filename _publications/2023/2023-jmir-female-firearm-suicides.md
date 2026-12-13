@@ -7,6 +7,7 @@ pub: "JMIR Mental Health"
 pub_date: "2023; 10:e49359"
 pub_last: ' <span class="badge badge-pill badge-publication badge-success">Journal Article</span>'
 abstract: "Validation of a large language model approach for identifying rare circumstances preceding female firearm suicides."
+abstract_zh: "验证利用大语言模型识别女性枪支自杀事件前罕见情境的方法。"
 authors:
   - Weipeng Zhou
   - Laura C. Prater

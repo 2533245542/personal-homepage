@@ -12,6 +12,8 @@ navbar_title: Home
 
         {% include widgets/profile_card_bio_only.html %}
 
+        {% include widgets/research_card.html %}
+
         {% if site.data.display.homepage.show_experience %}
             {% include widgets/experience_card.html %}
         {% endif %}
@@ -28,6 +30,7 @@ navbar_title: Home
         {%
         include widgets/publication_card.html
         publications=pubs
+        abstract_lang="zh"
         title='<i class="fas fa-star"></i> Selected Publications'
         %}
         {% endif %}
